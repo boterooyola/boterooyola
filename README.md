@@ -174,11 +174,13 @@ flowchart LR
 
 | Project | What it does | What it shows | Stack |
 |---|---|---|---|
-| ☸️ [**AKS-Cluster**](https://github.com/Juansex/AKS-Cluster) | Provisions a Kubernetes cluster on Azure and publishes an Nginx app with 3 replicas behind a LoadBalancer. | Cloud + IaC + orchestration in a single automated flow. | Terraform · Azure · Kubernetes |
+| ☸️ [**AKS-Cluster**](https://github.com/boterooyola/AKS-Cluster) | Provisions a Kubernetes cluster on Azure and publishes an Nginx app with 3 replicas behind a LoadBalancer. | Cloud + IaC + orchestration in a single automated flow. | Terraform · Azure · Kubernetes |
 | ⚡ [**Lab_Terraform**](https://github.com/Juansex/Lab_Terraform) | Deploys a serverless Azure Function with an HTTP trigger, 100% as code. | Serverless architecture, security best practices (TLS 1.2+) and reusable outputs. | Terraform · Azure Functions · Node.js |
-| 🔐 [**pentest-home-lab**](https://github.com/Juansex/pentest-home-lab) | Isolated pentesting lab with Kali Linux and Metasploitable 2 on an internal network with no Internet access. | Isolated network design, professional ethics and evidence-based documentation. | Kali · VirtualBox · Networking |
+| 🔐 [**pentest-home-lab**](https://github.com/boterooyola/pentest-home-lab) 🚧 *In progress* | Isolated pentesting lab with Kali Linux and Metasploitable 2 on an internal network with no Internet access. Lab build and isolation verified; enumeration and exploitation phases are next. | Isolated network design, professional ethics and evidence-based documentation. | Kali · VirtualBox · Networking |
 | 🌐 [**Networking_policies**](https://github.com/Juansex/Networking_policies) | Segments a 3-tier app (Nginx → API → PostgreSQL) with default-deny network policies on Kubernetes. | Principle of least privilege applied to container networking. | Kubernetes · Shell |
 | 📦 [**Helm-charts**](https://github.com/Juansex/Helm-charts) | Packages and deploys applications on Kubernetes with Helm, including a scan-exporter. | Repeatable, versioned deployments. | Helm · Kubernetes |
+| 🧪 [**automatizacion-petstay-serenity**](https://github.com/boterooyola/automatizacion-petstay-serenity) | UI test automation for a pet hotel web app: 14 scenarios across 4 user stories, run on every push. | Screenplay pattern, BDD and test results reported back to GitHub Issues from CI. | Serenity BDD · Cucumber · Selenium · GitHub Actions |
+| 🔌 [**automatizacion-karate-cajanegra**](https://github.com/boterooyola/automatizacion-karate-cajanegra) | API test automation using black-box techniques (state transitions and decision tables). | Quality gates inside the CI/CD pipeline. | Karate · Java · Gradle · GitHub Actions |
 
 ---
 
